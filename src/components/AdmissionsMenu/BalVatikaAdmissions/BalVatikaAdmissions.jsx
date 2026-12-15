@@ -246,7 +246,12 @@ const BalVatikaAdmissions = () => {
                   <span>Last date of receipt of forms</span>
                   <b>28.12.2026 (Monday)</b>
                 </li>
+                 <li>
+                  <span>Upload of Details(open seats)</span>
+                  <b>04 Jan 2027</b>
+                </li>
                 <li>
+                  
                   <span>
                     Resolution of queries of parents (by Email:{" "}
                     <a
@@ -263,6 +268,7 @@ const BalVatikaAdmissions = () => {
                   <span>Draw of lots</span>
                   <b>16 Jan 2027</b>
                 </li>
+                
                 <li>
                   <span>First List &amp; Waiting List 1</span>
                   <b>20.01.2027 (Wednesday) at 2:00 p.m.</b>
